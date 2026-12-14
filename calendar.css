@@ -3,3 +3,23 @@ body {
   min-height: 100vh;
   background: linear-gradient(180deg, #fff8d4 55%, #fff3b0 100%)
 }
+
+.calendar {
+      filter: drop-shadow(0 4px 8px rgba(99, 61, 51, 0.45));
+}
+
+.bottom-banner {
+    position: relative;
+    top: 100px;
+    width: 100%;
+    height: 300px;
+    background-color:#4A843B;
+}
+
+.bottom-text {
+    position: absolute;
+    color: white;
+    top: 90%;
+    left: 86%;
+
+}

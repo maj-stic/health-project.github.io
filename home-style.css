@@ -1,7 +1,13 @@
 body {
   margin: 0;
-  min-height: 100vh;
-  background: linear-gradient(180deg, #EFE6B6 55%, #DDC28B 100%)
+  min-height: 300vh;
+  background: linear-gradient(180deg, #EFE6B6 0%, #DDC28B 100%)
+  
+}
+
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 /*       General Website Color Pallete
@@ -14,9 +20,20 @@ Dark Blue     | #34557D      52, 85, 125
 Green         | #75AD56      117, 173, 86
 Dark Green    | #4A843B      74, 132, 59
 Pale Yellow   | #EFE6B6      239, 230, 182
-Darker Yellow | #DDC28B      221, 194, 139 
+Darker Yellow | #DDC28B      221, 194, 139
+Brown         | #5f3d33      99, 61, 51
 ------------------------------------------
 */
+
+.drop-shadow-1 {
+    filter: drop-shadow(0 4px 8px rgba(145, 27, 51, 0.45));
+}
+.drop-shadow-2 {
+    filter: drop-shadow(0 4px 8px rgba(74, 132, 59, 0.45));
+}
+.drop-shadow-3 {
+    filter: drop-shadow(0 4px 8px rgba(52, 85, 125, 0.45));
+}
 
 .banner-block {
     position:relative;
@@ -77,3 +94,165 @@ Darker Yellow | #DDC28B      221, 194, 139
 
 }
 
+.text-block-1 {
+    position: relative;
+    width: 70%;
+    height: 600px;
+    left: -5%;
+    top: -100px;
+    background-color: rgb(183, 58, 69);
+    border-radius: 90px;
+}
+
+.block-1-tabs {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    top: -90px;
+    right: 0px;
+    z-index: -1;
+}
+
+.Feature-Header {
+    position: relative;
+    font-weight: bold;
+    font-family: "BIZ UDPGothic", sans-serif;
+    color: #5f3d33;
+    font-size: 60px;
+    text-align: center;
+    top: 130px;
+    
+}
+
+.text-block-2 {
+    position: relative;
+    top: 200px;
+    width: 70%;
+    height: 600px;
+    right: -35%;
+    background-color: rgb(117, 173, 86);
+    border-radius: 90px;
+}
+
+.block-2-tabs {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    top: -90px;
+    left: 0%;
+    z-index: -1;
+}
+
+.text-block-3 {
+    position: relative;
+    top: 500px;
+    width: 70%;
+    height: 600px;
+    left: -5%;  
+    background-color: rgb(82, 123, 148);
+    border-radius: 90px;
+}
+
+.block-3-tabs {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;  
+    top: -90px;
+    right: 0px;
+    z-index: -1;  
+}
+
+.tabs {
+    width: 400px;
+    height: 600px;
+    border-radius: 90px;
+    background-color: var(--tab-color, var(--tabs, #B73A45));
+    transform: translateY(var(--tab-raise, var(--tabs, -70px)));
+}
+
+.weight-icon {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background-image: url("images/Weights.png");
+    filter: drop-shadow(0 8px 12px rgba(52, 85, 125, 1));
+    background-size: contain;
+    pointer-events: none;
+    user-select: none;
+    top: 16.5%;
+    right: 64%;
+    z-index: 1;
+}
+
+.wellness-icon {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background-image: url("images/diary.png");
+    filter: drop-shadow(0 8px 12px rgba(74, 132, 59, 1));
+    background-size: contain;
+    pointer-events: none;
+    user-select: none;
+    top: 16.5%;
+    left: 64%;
+    z-index: 1;
+    transform:rotate(-30deg)
+}
+
+.symptom-icon {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background-image: url("images/symptom.png");
+    filter: drop-shadow(0 8px 12px rgba(145, 27, 51, 1));
+    background-size: contain;
+    pointer-events: none;
+    user-select: none;
+    top: 16.5%;
+    right: 64%;
+    z-index: 1;
+        transform:rotate(30deg)
+}
+
+.bottom-banner {
+    position: relative;
+    top: 600px;
+    width: 100%;
+    height: 300px;
+    background-color:#4A843B;
+}
+
+.block-text-box {
+    position: absolute;
+    width: 900px;
+    height: 550px;
+    top: 25px;
+    right: 4%;
+    background-color: #DDC28B;
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+    border-radius: 90px;
+    z-index: 2;
+}
+
+.block-text-box-g {
+    position: absolute;
+    width: 900px;
+    height: 550px;
+    top: 25px;
+    left: 4%;
+    background-color: #DDC28B;
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);
+    border-radius: 90px;
+    z-index: 2;
+}
+
+.bottom-text {
+    position: absolute;
+    color: white;
+    top: 90%;
+    left: 86%;
+
+}
